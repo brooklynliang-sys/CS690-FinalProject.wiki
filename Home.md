@@ -59,7 +59,7 @@ The system shall help users organize and track movies and TV shows they want to 
 
 ## Non-Functional Requirements
 * NFR1 – [Usability: The system shall be easy to use through a simple console-based interface.](https://github.com/brooklynliang-sys/CS690-FinalProject/issues/2#issue-3898388131) It is appropriate because Chloe needs a quick and distraction-free way to track shows without clutter.
-* NFR2 – [Reliability: The system shall consistently save and retrieve watch list data without loss.](https://github.com/brooklynliang-sys/CS690-FinalProject/issues/3#issue-3898395723) It is appropriate because The system shall consistently save and retrieve watch list data without loss.
+* NFR2 – [Reliability: The system shall consistently save and retrieve watch list data without loss.](https://github.com/brooklynliang-sys/CS690-FinalProject/issues/3#issue-3898395723) It is appropriate because losing progress would defeat the purpose of tracking viewing history.
 
 ***
 

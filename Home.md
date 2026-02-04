@@ -56,3 +56,6 @@ The system shall help users organize and track movies and TV shows they want to 
   * FR9: The system shall allow the user to remove a watch item
   * FR10: The system shall update the watch list after removal
 
+## Non-Functional Requirements
+* NFR1 – Usability: The system shall be easy to use through a simple console-based interface.
+* NFR2 – Reliability: The system shall consistently save and retrieve watch list data without loss.

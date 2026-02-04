@@ -85,3 +85,4 @@ Reason: Tracking and updating progress is critical before viewing or managing th
 ***
 
 ## Prototype
+[Prototype page](https://github.com/brooklynliang-sys/CS690-FinalProject/wiki/Prototype)

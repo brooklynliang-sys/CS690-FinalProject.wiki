@@ -70,7 +70,7 @@ The system shall help users organize and track movies and TV shows they want to 
 ***
 
 ## Prioritization
-### User Cases
+### Use Cases
 * High: Add Watch Item, Update Watching Progress  
 * Medium: View Watch List, Resume Watching  
 * Low: Remove Watch Item

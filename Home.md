@@ -56,6 +56,33 @@ The system shall help users organize and track movies and TV shows they want to 
   * FR9: The system shall allow the user to remove a watch item
   * FR10: The system shall update the watch list after removal
 
+***
+
 ## Non-Functional Requirements
 * NFR1 – [Usability: The system shall be easy to use through a simple console-based interface.](https://github.com/brooklynliang-sys/CS690-FinalProject/issues/2#issue-3898388131) It is appropriate because Chloe needs a quick and distraction-free way to track shows without clutter.
 * NFR2 – [Reliability: The system shall consistently save and retrieve watch list data without loss.](https://github.com/brooklynliang-sys/CS690-FinalProject/issues/3#issue-3898395723) It is appropriate because The system shall consistently save and retrieve watch list data without loss.
+
+***
+
+## Constraints
+* The user interface shall be console-based
+* The system shall be developed using dotnet version 10
+
+***
+
+## Prioritization
+### User Cases
+* High: Add Watch Item, Update Watching Progress  
+* Medium: View Watch List, Resume Watching  
+* Low: Remove Watch Item
+
+### Functional Requirement Prioritization
+* High: FR1–FR6 (core tracking functionality)
+* Medium: FR7–FR8 (resuming viewing)
+* Low: FR9–FR10 (list maintenance)
+
+Reason: Tracking and updating progress is critical before viewing or managing the list.
+
+***
+
+## Prototype

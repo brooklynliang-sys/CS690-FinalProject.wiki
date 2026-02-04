@@ -57,5 +57,5 @@ The system shall help users organize and track movies and TV shows they want to 
   * FR10: The system shall update the watch list after removal
 
 ## Non-Functional Requirements
-* NFR1 – Usability: The system shall be easy to use through a simple console-based interface.
+* NFR1 – [Usability: The system shall be easy to use through a simple console-based interface.](https://github.com/brooklynliang-sys/CS690-FinalProject/issues/2#issue-3898388131)
 * NFR2 – Reliability: The system shall consistently save and retrieve watch list data without loss.

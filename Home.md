@@ -41,21 +41,20 @@ The system shall help users organize and track movies and TV shows they want to 
 ***
 ## Use Cases (UC)
 * UC1: Add Watch Item
-  * FR1: The system shall allow the user to add a movie or TV show to a watch list
-  * FR2: The system shall store the title and type (movie or TV show)
+  * [FR1: The system shall allow the user to add a movie or TV show to a watch list](https://github.com/brooklynliang-sys/CS690-FinalProject/issues/4#issue-3898518966)
+  * [FR2: The system shall store the title and type (movie or TV show)](https://github.com/brooklynliang-sys/CS690-FinalProject/issues/5#issue-3898521034)
 * UC2: View Watch List
-  * FR3: The system shall display all saved watch items
-  * FR4: The system shall show the status of each item (not started, in progress, completed)
+  * [FR3: The system shall display all saved watch items](https://github.com/brooklynliang-sys/CS690-FinalProject/issues/6#issue-3898521964)
+  * [FR4: The system shall show the status of each item (not started, in progress, completed)](https://github.com/brooklynliang-sys/CS690-FinalProject/issues/7#issue-3898523102)
 * UC3: Update Watching Progress
-  * FR5: The system shall allow the user to update the last watched episode
-  * FR6: The system shall allow the user to mark an item as completed
+  * [FR5: The system shall allow the user to update the last watched episode](https://github.com/brooklynliang-sys/CS690-FinalProject/issues/8#issue-3898524284)
+  * [FR6: The system shall allow the user to mark an item as completed](https://github.com/brooklynliang-sys/CS690-FinalProject/issues/9#issue-3898525071)
 * UC4: Resume Watching
-  * FR7: The system shall display the last recorded progress for a selected item
-  * FR8: The system shall allow the user to quickly identify where to resume watching
+  * [FR7: The system shall display the last recorded progress for a selected item](https://github.com/brooklynliang-sys/CS690-FinalProject/issues/10#issue-3898525520)
+  * [FR8: The system shall allow the user to quickly identify where to resume watching](https://github.com/brooklynliang-sys/CS690-FinalProject/issues/11#issue-3898526042)
 * UC5: Remove Watch Item
-  * FR9: The system shall allow the user to remove a watch item
-  * FR10: The system shall update the watch list after removal
-
+  * [FR9: The system shall allow the user to remove a watch item](https://github.com/brooklynliang-sys/CS690-FinalProject/issues/12#issue-3898526443)
+  * [FR10: The system shall update the watch list after removal](https://github.com/brooklynliang-sys/CS690-FinalProject/issues/13#issue-3898526913)
 ***
 
 ## Non-Functional Requirements

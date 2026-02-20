@@ -1,7 +1,7 @@
 ### Download the executable
 * Go to the latest release:
   * https://github.com/brooklynliang-sys/CS690-FinalProject
-* Download the executable called Source code(zip)
+* Download the Source code(zip)
 * Unzip it in your local
 
 ### Environment Requirements

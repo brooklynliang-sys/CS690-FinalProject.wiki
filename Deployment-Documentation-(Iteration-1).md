@@ -9,3 +9,7 @@
 2. Navigate to project folder
 
 3. Run:
+   > dotnet run
+
+### File Structure
+

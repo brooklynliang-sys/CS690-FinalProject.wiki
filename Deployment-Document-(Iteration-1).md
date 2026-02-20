@@ -14,7 +14,7 @@
 
 2. Navigate to project folder
 
-3. Run:
+3. Run the following command in terminal:
    > dotnet run
 
 ### File Structure

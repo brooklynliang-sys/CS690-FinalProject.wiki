@@ -1,4 +1,4 @@
-### Download the executable
+### Download the application v1.0.0
 * Go to the latest release:
   * https://github.com/brooklynliang-sys/CS690-FinalProject/releases/tag/v1.0.0
 * Download the Source code(zip)

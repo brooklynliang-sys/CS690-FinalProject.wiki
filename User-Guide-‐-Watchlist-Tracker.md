@@ -92,3 +92,14 @@ A confirmation message will appear before the item is removed.
 5. Later, choose Resume watching to see where to continue.
 
 6. Once finished, mark the show as Completed.
+
+## Data Storage
+
+All watchlist data is stored in a local file:
+> watchlist.json
+
+This file is automatically updated whenever changes are made to the watchlist.
+
+Because of this, the user's watchlist will still be available the next time the application is run.
+
+

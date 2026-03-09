@@ -23,7 +23,7 @@ Before running the application, ensure the following are installed:
 
 1. Open a terminal
 
-2. Navigate to the project folder \CS690-FinalProject-2.0.0\WatchList
+2. Navigate to the project folder CS690-FinalProject-2.0.0/WatchListProject/WatchList
 
 3. Run the program using the command:
    > dotnet run

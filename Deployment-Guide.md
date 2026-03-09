@@ -34,7 +34,7 @@ Clone the project repository from GitHub.
 
 Navigate to the project directory:
 
-> cd CS690-FinalProject
+> cd CS690-FinalProject/WatchListProject/WatchList
 
 ## Building the Application
 

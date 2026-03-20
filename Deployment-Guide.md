@@ -10,6 +10,10 @@ Users can run the application locally and execute automated tests to verify that
 
 Project repository: https://github.com/brooklynliang-sys/CS690-FinalProject
 
+### Maintenance Phase Update:
+
+The final version of the application includes all functional requirements (FR1–FR10) and has been refined for stability, usability, and correctness. Additional improvements ensure that watchlist updates, progress tracking, and data persistence behave consistently across all operations.
+
 ## Environment Requirements
 
 Before running the application, ensure the following software is installed:
@@ -38,6 +42,10 @@ Navigate to the project directory:
 
 > cd CS690-FinalProject/WatchListProject/WatchList
 
+Alternatively, users can download a specific release version from the GitHub Releases page:
+
+https://github.com/brooklynliang-sys/CS690-FinalProject/releases
+
 ## Building the Application
 
 Compile the project using the following command:
@@ -48,7 +56,9 @@ This command will restore dependencies and build both the main application and t
 
 ## Running Automated Tests
 
-The project includes automated unit tests to verify the functionality of key modules.
+The project includes automated unit tests to verify the functionality of key modules and ensure that all functional requirements are correctly implemented.
+
+These tests also support system reliability by confirming that operations such as adding, updating, and removing items behave consistently.
 
 To run the tests, execute:
 
@@ -66,7 +76,7 @@ All tests should pass before using the application.
 
 Navigate to the application folder and run:
 
-> dotnet run --project WatchList
+> dotnet run 
 
 The program will start and display the main menu:
 
@@ -134,13 +144,15 @@ Application data is stored locally in:
 
 This file is automatically created and updated when users add or update watchlist items.
 
-Application Release
+## Application Release
 
 The application is released on GitHub using version tags.
 
 Iteration releases:
 
-> v1.0.0 — Iteration 1
+> v1.0.0 — Iteration 1  
+> v2.0.0 — Iteration 2  
+> v3.0.0 — Maintenance / Final Release  
 
-> v2.0.0 — Iteration 2
+The final release (v3.0.0) includes full implementation of all functional requirements and represents the completed system.
 

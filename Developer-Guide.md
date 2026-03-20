@@ -14,6 +14,12 @@ The project was implemented in two iterations:
 
 The goal of the project is to provide a simple tool for users like Chloe to keep track of their watchlist and viewing progress.
 
+### Maintenance Phase Update:
+
+In the final maintenance phase, the system has been enhanced to fully implement all functional requirements (FR1–FR10). Improvements include better handling of movie vs TV show progress, clearer display of watch progress, and more reliable update and removal operations.
+
+The system now ensures that all required features are complete, consistent, and testable.
+
 ## Project Architecture
 
 The application follows a modular architecture that separates responsibilities into different classes.
@@ -31,6 +37,23 @@ The main modules are:
 > Models
 
 Each module has a specific responsibility which improves readability, maintainability, and testability of the code.
+
+## Functional Requirement Mapping
+
+The following table shows how each functional requirement is implemented in the system:
+
+- FR1 – Add watch item → ConsoleUI + WatchlistManager.AddItem()
+- FR2 – Store title and type → WatchItem model + WatchlistStorage
+- FR3 – Display all items → WatchlistManager.GetAllItems()
+- FR4 – Show status → WatchItem.Status property
+- FR5 – Update last watched episode → WatchlistManager.UpdateProgressById()
+- FR6 – Mark item as completed → WatchlistManager.MarkCompletedById()
+- FR7 – Display last recorded progress → ConsoleUI display + WatchItem progress fields
+- FR8 – Identify resume point → Watchlist display + ResumeWatching()
+- FR9 – Remove item → WatchlistManager.RemoveById()
+- FR10 – Update list after removal → Immediate refresh in ConsoleUI
+
+This mapping ensures traceability between requirements and implementation.
 
 ## Main Components
 ### Program.cs
@@ -102,6 +125,8 @@ Responsibilities include:
 * Retrieving watchlist information
 
 The manager communicates with the storage module to persist data.
+
+This module plays a key role in implementing most functional requirements (FR1–FR10) by coordinating data operations and enforcing application logic.
 
 ## WatchlistStorage
 
@@ -187,7 +212,9 @@ This project contains tests for the main modules.
 
 * WatchlistStorage
 
-Each test verifies that the module behaves as expected.
+Each test verifies that the module behaves as expected and ensures that core functional requirements (such as adding items, updating progress, and removing items) are correctly implemented.
+
+Testing also supports system reliability (NFR2) by confirming that data operations are consistent and error-free.
 
 ## Running Tests
 
@@ -216,6 +243,8 @@ The file is automatically updated whenever the user:
 This ensures that data persists between application sessions.
 
 ## Known Limitations
+
+Despite these limitations, all functional requirements (FR1–FR10) are fully implemented and validated through testing.
 
 The current version of the application has a few limitations:
 
